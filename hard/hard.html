@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V.02 🧮</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+    <style>
+        .circle {
+  font-weight: bold;
+  color: #4E6A54;
+  font-size: 19px;
+  width: 55px;
+  height: 55px;
+  background-color: #E5E7EBe1;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+    </style>
+    
+</head>
+
+<body class="bg-[#4E6A54] box-border">
+
+    <div class="bg-[#6E8A74]">
+    
+        <div class="flex flex-row p-4 md:justify-center justify-end gap-8 font-serif px-2 font-semibold text-gray-300">
+            <a class="md:visible collapse" href="../easy/easy.html">მარტივი</a>
+        <a class="md:visible collapse" href="../medium/medium.html">საშუალო</a>
+        <a class="md:visible collapse" href="../hard/hard.html">რთული</a>
+        <a class="md:visible collapse" href="#">სერიები</a>
+        <img src="../icons/1.png"/ class="w-6 md:hidden visible" id="open" onclick="openTab()">
+        </div>
+
+        <div id="tab" class="-translate-y-[100vh]  bg-[#6E8A74] absolute top-0 left-0 w-screen h-screen z-2 flex justify-between">
+            
+            <div class="flex flex-col px-7 py-7 gap-8 font-serif px-2 font-semibold text-gray-300">
+                <a href="../easy/easy.html">მარტივი</a>
+                <a href="../medium/medium.html">საშუალო</a>
+                <a href="../hard/hard.html">რთული</a>
+                <a href="#">სერიები</a>
+            </div>
+
+            <img src="../icons/2.png" class="w-6 h-6 m-7" id="close" onclick="closeTab()">
+            
+        </div>
+        
+    </div>
+
+ 
+    <div class="flex flex-col items-center justify-center lg:translate-y-20 p-8 gap-5">
+
+    <p class="font-serif px-2 font-semibold text-gray-300 text-lg">რთული სათვლელი</p>
+        
+        <div class="flex flex-wrap gap-4 text-[#3E5A44] font-bold text-center md:w-[500px] w-[250px]">  
+
+            <a href="hard1.html" class="bg-[#8D9F8A] p-4 rounded-lg w-[240px]">1-იანი ფერი</a>
+            <a href="hard2.html" class="bg-[#8D9F8A] p-4 rounded-lg w-[240px]">2-იანი ფერი</a>
+            <a href="hard5.html" class="bg-[#8D9F8A] p-4 rounded-lg w-[240px]">5-იანი ფერი</a>
+            <a href="hard25.html" class="bg-[#8D9F8A] p-4 rounded-lg w-[240px]">25-იანი ფერი</a>
+            
+        </div>
+
+    </div>
+   
+    </div>
+   
+    <script src="../js/navbar.js"></script>
+
+</body>
+</html>

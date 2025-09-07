@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V.02 🧮</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+    <style>
+        .circle {
+  font-weight: bold;
+  color: #4E6A54;
+  font-size: 19px;
+  width: 55px;
+  height: 55px;
+  background-color: #E5E7EBe1;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+    </style>
+    
+</head>
+
+<body class="bg-[#4E6A54] box-border">
+
+    <div class="bg-[#6E8A74]">
+    
+        <div class="flex flex-row p-4 md:justify-center justify-end gap-8 font-serif px-2 font-semibold text-gray-300">
+            <a class="md:visible collapse" href="../easy/easy.html">მარტივი</a>
+        <a class="md:visible collapse" href="../medium/medium.html">საშუალო</a>
+        <a class="md:visible collapse" href="../hard/hard.html">რთული</a>
+        <a class="md:visible collapse" href="#">სერიები</a>
+        <img src="../icons/1.png"/ class="w-6 md:hidden visible" id="open" onclick="openTab()">
+        </div>
+
+        <div id="tab" class="-translate-y-[100vh]  bg-[#6E8A74] absolute top-0 left-0 w-screen h-screen z-2 flex justify-between">
+            
+            <div class="flex flex-col px-7 py-7 gap-8 font-serif px-2 font-semibold text-gray-300">
+                <a href="../easy/easy.html">მარტივი</a>
+                <a href="../medium/medium.html">საშუალო</a>
+                <a href="../hard/hard.html">რთული</a>
+                <a href="#">სერიები</a>
+            </div>
+
+            <img src="../icons/2.png" class="w-6 h-6 m-7" id="close" onclick="closeTab()">
+            
+        </div>
+        
+    </div>
+
+    <div class="bg-[#4E6A54] box-border flex md:flex-row flex-col justify-center md:gap-20">
+         <div class="calculator p-8 relative w-[280px] h-[330px] lg:translate-y-20 mb-8">
+        <p id="number1" class="absolute top-[205px] left-[147px] circle z-1"></p>
+        <p id="number2" class="absolute top-[205px] left-[62px] circle"></p>
+        <p id="number3" class="absolute top-[135px] left-[147px] circle"></p>
+        <p id="number4" class="absolute top-[205px] left-[227px] circle"></p>
+        <p id="number5" class="absolute top-[277px] left-[147px] circle"></p>
+        <p id="number6" class="absolute top-[277px] left-[62px] circle"></p>
+        <p id="number7" class="absolute top-[135px] left-[62px] circle"></p>
+        <p id="number8" class="absolute top-[277px] left-[227px] circle"></p>
+        <p id="number9" class="absolute top-[135px] left-[227px] circle"></p>
+        <p id="number10" class="absolute top-[7px] left-[147px] circle"></p>
+        <p id="number11" class="absolute top-[7px] left-[227px] circle"></p>
+        <p id="number12" class="absolute top-[7px] left-[62px] circle"></p>
+
+        <p class="absolute top-[15px] left-[138px] text-[110px] font-serif rotate-270 text-[#852928]">7</p>
+        <p class="absolute top-[150px] left-[140px] text-[110px] font-serif rotate-270">8</p>
+
+        <div class="flex flex-wrap w-[280px] h-[330px]">
+            
+       <div class="w-[60px] h-[130px] border-y-3 border-r-3 border-gray-200"></div>
+       <div class="w-[160px] h-[130px] border-y-3 border-gray-200"></div>
+       <div class="w-[60px] h-[130px] border-y-3 border-l-3 border-gray-200"></div>
+       <div class="w-[60px] h-[140px]  border-r-3 border-gray-200"></div>
+       <div class="w-[160px] h-[140px]"></div>
+       <div class="w-[60px] h-[140px] border-l-3 border-gray-200"></div>
+       <div class="w-[60px] h-[60px] border-t-3 border-r-3 border-gray-200"></div>
+       <div class="w-[160px] h-[60px] border-t-3 border-gray-200"></div>
+       <div class="w-[60px] h-[60px] border-t-3 border-l-3 border-gray-200"></div>
+
+        </div>
+        
+        
+        
+    </div>
+    <div class="p-8 flex flex-col gap-4 w-280px lg:translate-y-20 ">  
+        <p class="font-serif px-2 font-semibold text-gray-300">მოცემულია 5-იანი ფერი.</p>
+        <p class="font-serif px-2 font-semibold text-gray-300">რამდენი დოლარია გადახდა?</p>
+            <input type="number" id="userAnswer" placeholder="შეიყვანე პასუხი" class="w-full font-serif border-2 border-gray-200 p-2 rounded-lg placeholder:text-gray-200 placeholder:opacity-50">
+            <button onclick="checkAnswer()" class="w-full bg-[#8D9F8A] text-[#4E6A54] font-bold p-2 rounded-lg">Check?</button>
+            <p id="result" class="font-serif px-2 font-semibold text-gray-300">შეიყვანე პასუხი ზემოთ</p>
+        
+        </div>
+    </div>
+    
+    <script src="../js/medium/medium5.js"></script>
+    <script src="../js/navbar.js"></script>
+
+</body>
+</html>
